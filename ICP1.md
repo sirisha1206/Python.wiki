@@ -4,6 +4,21 @@
 ### Professor:Yug Yung Lee
 
 1.Differences between Python 2 and Python 3
+   Integer division
+      Python 2:
+        print '5 / 2 =', 5 / 2     output:2
+      Python 3:
+        print ('5 / 2 =', 5 / 2 )    output:2.5
+   Print function
+      Python 2:
+         print 'Hello world!!!'
+      Python3:
+         print ('Hello world!!!')
+   Parsing input
+      Python 2:
+      input1 = raw_input('enter a number: ')
+      Python 3:
+      input1 = input('enter a number: ')
 
 Code snippet to get the current version we are using:
 ![](https://github.com/sirisha1206/Python/blob/master/ICP/ICP1/Documentation/q1c.PNG)
