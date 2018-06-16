@@ -99,3 +99,11 @@ To find the frequent number in the vector we used np.bincount(ranVector).argmax(
 
 Conclusion:
 Implemented all the tasks given .
+
+[SourceCode](https://github.com/sirisha1206/Python/tree/master/Lab/Lab1/Source)
+
+[VideoLink](https://youtu.be/bEaeJ3ukIQ0)
+
+References:
+https://www.stackoverflow.com
+https://www.geeksforgeeks.com
