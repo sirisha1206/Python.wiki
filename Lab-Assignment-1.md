@@ -44,3 +44,50 @@ To get the reverse of each word in the sentence we iterated through the each wor
 ### Output:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/2q_o.PNG)
+
+## Task3:Finding the triplets in the list which gives the sum to zero
+
+
+### Code:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_c.PNG)
+
+### Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_o.PNG)
+
+## Task4:Finding the items common in both the lists and uncommon in 2 lists
+
+We have taken the items in the lists from the user separated by space and split them with space.
+We found the intersection of 2 lists using & operator by converting them to sets.
+We found the uncommon items of 2 lists using symmetric_difference() by converting them to sets.
+
+### Code:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/4q_c.PNG)
+
+### Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/4q_o.PNG)
+
+## Task5:Implenting object oriented programming concepts by implementing library management system
+
+### Code:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_c.PNG)
+
+### Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_o.PNG)
+
+## Task6:Generating the random vector of size 15 between 0-20 and finding the most frequent number in the vector
+
+To perform this task we used numpy module and generated a random vector using random function.(np.random.randint(20,size=15)).
+To find the frequent number in the vector we used np.bincount(ranVector).argmax() function.
+### Code:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/6q_c.PNG)
+
+### Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/6q_o.PNG)
