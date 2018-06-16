@@ -16,7 +16,7 @@ Code to find triplets in the list which gives the sum of zero.
 ## Task 4:
 Two lists having the students attending python class and web class.Task is to find out the list of students attending both and list of students who are uncommon in both
 ## Task 5:
-
+Implement inheritance,multiple inheritance and other object oriented concepts
 ## Task 6:
 To create random vector of size 15 having only Integers in the range 0-20 and find out the frequent number in the vector. list
 
@@ -71,14 +71,22 @@ We found the uncommon items of 2 lists using symmetric_difference() by convertin
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/4q_o.PNG)
 
 ## Task5:Implenting object oriented programming concepts by implementing library management system
-
+We have created 5 classes Person,Student,Librarian,Book,BookBorrow.Person is the base class ,Student and Librarian are inherited from Person Class and BookBorrow is inherited from Student and Book classes.We used private data member to __count the number of persons.
 ### Code:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_c.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/5q_c1.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/5q_c2.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/5q_c3.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/5q_c4.PNG)
+
+
+
 
 ### Output:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_o.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/5q_o1.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/5q_o2.PNG)
+
 
 ## Task6:Generating the random vector of size 15 between 0-20 and finding the most frequent number in the vector
 
