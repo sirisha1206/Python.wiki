@@ -46,15 +46,15 @@ To get the reverse of each word in the sentence we iterated through the each wor
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/2q_o.PNG)
 
 ## Task3:Finding the triplets in the list which gives the sum to zero
-
+We sorted the list of numbers in ascending order and implemented the following logic to find the triplets.
 
 ### Code:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_c.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/3q_c.PNG)
 
 ### Output:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/1q_o.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab1/Documentation/3q_o.PNG)
 
 ## Task4:Finding the items common in both the lists and uncommon in 2 lists
 
