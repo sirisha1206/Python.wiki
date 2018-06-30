@@ -66,6 +66,74 @@ Accuracy for svm classification with linear model is having high accuracy compar
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/2q_o.PNG)
 
 ## Task3
+Usage of Natural Language Tool Kit
+We have taken the sample text in a file and saved the content of the file to a variable and applied word and sentence tokentization on the data.
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_c1.PNG)
+
+###Lemmatization
+
+### Code
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_c2.PNG)
+
+### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_o1.PNG)
+
+### Bigrams
+
+### Code
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_c3.PNG)
+
+### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_o6.PNG)
+
+### Word frequency of the bigrams
+
+### Code
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_c4.PNG)
+
+### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_o2.PNG)
+
+
+### Top 5 frequent bigrams
+
+### Code
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_c5.PNG)
+
+### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_o3.PNG)
+
+
+### Sentences with top 5 bigrams
+
+### Code
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_c6.PNG)
+
+### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_o5.PNG)
+
+
+### Concatenation of sentences with most frequent bigrams
+
+### Code
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_c7.PNG)
+
+### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/3q_o6.PNG)
+
 
 ## Task 4
 
