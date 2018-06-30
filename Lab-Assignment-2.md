@@ -15,6 +15,9 @@ The main objective of this assignment is to implement the machine learning algor
 Comparison of Linear Discriminant Analysis and Logistic Regression classification Algorithms:
 
 For this task we have taken the iris dataset from sklearn library. we have split the data into training and testing datasets.
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/1q_c1.PNG)
+
 Steps to make prediction using LDA:
 1.Create the object for Linear Discriminant Analysis
 2.Train the model based on the training dataset created.
@@ -26,13 +29,22 @@ The accuracy value is more for Linear discriminant analysis in which we have tak
 
 ### Code:
 
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/1q_c2.PNG)
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/1q_c3.PNG)
+
 ### Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/1q_o1.PNG)
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/1q_o2.PNG)
 
 ## Task 2:
 Support Vector Machine Implementation
 
 For SVM,we have chosen the digits dataset from sklearn library.We split the data into training and testing data with 20% test data.
 
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/2q_c1.PNG)
 
 ### Linear kernel Model
 
@@ -45,7 +57,13 @@ Create the object for svm with kernal as rbf kernel and train the dataset with t
 ### Report
 Accuracy for svm classification with linear model is having high accuracy compared to the rbf kernel model.
 
+### Code
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/2q_c2.PNG)
+
 ### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/2q_o.PNG)
 
 ## Task3
 
@@ -54,6 +72,9 @@ Accuracy for svm classification with linear model is having high accuracy compar
 K Nearest Neighbor Algorithm
 
 For KNN algorithm we have used digits dataset from sklearn library.we have split the data into training and testing data.
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/4q_c1.PNG)
+
 
 Steps to get the accuracy of KNN with different k values:
 
@@ -69,5 +90,13 @@ As the value increases the accuracy score is decreasing which means they are inv
 
 ### Code
 
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/4q_c2.PNG)
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/4q_c3.PNG)
+
 ### Output
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/4q_o1.PNG)
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/4q_o2.PNG)
 
