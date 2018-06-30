@@ -19,12 +19,17 @@ For this task we have taken the iris dataset from sklearn library. we have split
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/1q_c1.PNG)
 
 Steps to make prediction using LDA:
+
 1.Create the object for Linear Discriminant Analysis
+
 2.Train the model based on the training dataset created.
+
 3.Predict the value with the test dataset using predict() function.
+
 4.Find the accuracy score using metrics.accuracy_score() function.
 
 ### Report: 
+
 The accuracy value is more for Linear discriminant analysis in which we have taken 3 classes for classification when compared to the logistic regression.Therefore,LDA can be used when the dependent variable has 2 or more groups but logistic regression can be used only when we have two categories and to find the probabilities of these two categories.
 
 ### Code:
@@ -147,10 +152,15 @@ For KNN algorithm we have used digits dataset from sklearn library.we have split
 Steps to get the accuracy of KNN with different k values:
 
 1.Select the k range from 1 to 60
+
 2.Create an object for knn classifier with varying number of neighbors.
+
 3.Train the model with the training data
+
 4.Predict the value
+
 5.Get the accuracy
+
 6.Plot the graph
 
 ### Report
@@ -167,4 +177,14 @@ As the value increases the accuracy score is decreasing which means they are inv
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/4q_o1.PNG)
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab2/Documentation/4q_o2.PNG)
+
+## Conclusion
+
+All the given tasks have been implemented
+
+## References:
+
+https://www.stackoverflow.com
+
+https://www.geeksforgeeks.com
 
