@@ -183,6 +183,10 @@ As the value increases the accuracy score is decreasing which means they are inv
 
 All the given tasks have been implemented
 
+[Source Code](https://github.com/sirisha1206/Python/tree/master/Lab/Lab2/Source)
+
+[Video Link](https://youtu.be/Ps31tqm2XJM)
+
 ## References:
 
 https://www.stackoverflow.com
