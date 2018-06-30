@@ -58,9 +58,10 @@ Create the object for svm with kernel as linear and train the dataset with the l
 ### RBF kernel model
 
 Create the object for svm with kernal as rbf kernel and train the dataset with the rbf kernel model.Predict the value with the trained model and get the accuracy score.
+Accuracy can be improved by normalizing the data and also by using the BaggingClassifier from sklearn.ensemble.
 
 ### Report
-Accuracy for svm classification with linear model is having high accuracy compared to the rbf kernel model.
+Accuracy for svm classification with linear model is having high accuracy compared to the rbf kernel model with respect to the digits dataset.
 
 ### Code
 
@@ -164,7 +165,7 @@ Steps to get the accuracy of KNN with different k values:
 6.Plot the graph
 
 ### Report
-As the value increases the accuracy score is decreasing which means they are inversely proportional.
+As the value increases the accuracy score is decreasing which means they are inversely proportional.When the k value is small,it has high variance and low bias.When the k value increases it has low variance and high bias with smooth boundaries.
 
 ### Code
 
