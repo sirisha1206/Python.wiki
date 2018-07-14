@@ -153,7 +153,7 @@ Plot:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_3.png)
 
-### Test Case 4:
+### Test Case 4: Adam Optimizer
 
 Parameters:
 
@@ -169,9 +169,9 @@ Plot:
 
 Tensor Board:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/lr_tensorboard_1_rms.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_adam.PNG)
 
-### Test Case 5:
+### Test Case 5:Adagrad Optimizer
 
 Parameters:
 
@@ -185,9 +185,11 @@ Plot:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_5.png)
 
+Tensor Board:
 
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_adagrad.PNG)
 
-### Test Case 6:
+### Test Case 6:RMS Optimizer
 
 Parameters:
 
@@ -201,7 +203,11 @@ Plot:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_6.png)
 
-### Test Case 7:
+Tensor Board:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_rms.PNG)
+
+### Test Case 7:Gradient Descent Optimizer
 
 Parameters:
 
@@ -215,4 +221,11 @@ Plot:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_7.png)
 
+Tensor Board:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_gd.PNG)
+
+Conclusion:
+
+All the tasks have been implemented successfully.
 
