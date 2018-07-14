@@ -115,6 +115,10 @@ Word Embeddings
 
 For this task we have chosen the ewik8 dataset in 'http://mattmahoney.net/dc/enwik8.zip' URL.We have changed the different hyper parameters like optimizers,learning rate,number of steps,step size and observed the loss.
 
+### Observations:
+
+We observed that Adam Optimizer has lowest loss(3) when the learning rate is low like 0.01 ,but loss has gone up on increasing the learning rate.Adagrad Optimizer also has the low loss of 2 which is very near to the Adam Optimizer.
+
 ### Test Case 1:
 
 Parameters:
@@ -175,11 +179,11 @@ Tensor Board:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_adam.PNG)
 
-### Test Case 5:Adagrad Optimizer
+### Test Case 5:RMS Optimizer
 
 Parameters:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_5.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_5_rms.PNG)
 
 Output:
 
@@ -193,11 +197,11 @@ Tensor Board:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_adagrad.PNG)
 
-### Test Case 6:RMS Optimizer
+### Test Case 6:Gradient Descent Optimizer
 
 Parameters:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_6.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_6_gd.PNG)
 
 Output:
 
@@ -211,11 +215,11 @@ Tensor Board:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_rms.PNG)
 
-### Test Case 7:Gradient Descent Optimizer
+### Test Case 7:Adagrad Optimizer
 
 Parameters:
 
-![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_7.PNG)
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_7_adagrad.PNG)
 
 Output:
 
