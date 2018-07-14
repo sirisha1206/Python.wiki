@@ -105,3 +105,114 @@ Tensor Board:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/lr_tensorboard_4_gd.PNG)
 
+## Task 2:
+
+Word Embeddings
+
+For this task we have chosen the ewik8 dataset in 'http://mattmahoney.net/dc/enwik8.zip' URL.We have changed the different hyper parameters like optimizers,learning rate,number of steps,step size and observed the loss.
+
+### Test Case 1:
+
+Parameters:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_1.PNG)
+
+Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_output_1.PNG)
+
+Plot:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_1.png)
+
+### Test Case 2:
+
+Parameters:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_2.PNG)
+
+Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_output_2.PNG)
+
+Plot:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_2.png)
+
+### Test Case 3:
+
+Parameters:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_3.PNG)
+
+Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_output_3.PNG)
+
+Plot:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_3.png)
+
+### Test Case 4:
+
+Parameters:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_4.PNG)
+
+Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_output_4.PNG)
+
+Plot:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_4.png)
+
+Tensor Board:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/lr_tensorboard_1_rms.PNG)
+
+### Test Case 5:
+
+Parameters:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_5.PNG)
+
+Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_output_5.PNG)
+
+Plot:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_5.png)
+
+
+
+### Test Case 6:
+
+Parameters:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_6.PNG)
+
+Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_output_6.PNG)
+
+Plot:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_6.png)
+
+### Test Case 7:
+
+Parameters:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_parametrers_7.PNG)
+
+Output:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_output_7.PNG)
+
+Plot:
+
+![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/we_fig_7.png)
+
+
