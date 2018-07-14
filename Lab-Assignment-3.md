@@ -237,3 +237,6 @@ Tensor Board:
 
 All the tasks have been implemented successfully.
 
+[Source Code](https://github.com/sirisha1206/Python/tree/master/Lab/Lab3/Source)
+
+[Video Link](https://youtu.be/yAxA4H8zgd4)
