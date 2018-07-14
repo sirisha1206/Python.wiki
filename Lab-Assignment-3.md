@@ -19,6 +19,10 @@ The hyper parameters include optimizers,learning rate,number of steps,step size.
 
 For the 4 optimizers we tried to change the number of steps,batch size,learning rate and observed the accuracy values.
 
+### Observations:
+For all the different optimizers implemented,we found that gradient descent optimizer got the highest accuracy of 92% for learning rate 0.9.But the value has decreased to 84% for learning rate of 0.01.
+Adagrad Optimizer has the consistent accuracy of 91% for different different values of learning rate.
+
 ### Test Case 1: RMS Optimizer
 
 Parameters:
