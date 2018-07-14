@@ -233,7 +233,7 @@ Tensor Board:
 
 ![](https://github.com/sirisha1206/Python/blob/master/Lab/Lab3/Documentation/tensorboard_gd.PNG)
 
-Conclusion:
+## Conclusion:
 
 All the tasks have been implemented successfully.
 
